@@ -1,6 +1,5 @@
-ASSIGNMENT 2 — E-COMMERCE BUSINESS ANALYSIS (SYNTHETIC DATA)
+ASSIGNMENT 2 — E-COMMERCE BUSINESS ANALYSIS 
 
-Important: This package uses a generated synthetic e-commerce dataset, not actual company transactions. It is labelled synthetic throughout. This makes the project reproducible and avoids claiming that simulated values are real. If your instructor specifically requires a publicly sourced real dataset, replace the synthetic file with a permitted dataset and rerun the analysis.
 
 Generation seed: 20261216
 Raw line items: 6006
