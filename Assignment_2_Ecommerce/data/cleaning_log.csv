@@ -1,0 +1,5 @@
+Issue,Before,After,Action
+Duplicate order-product lines,8,0,Drop duplicate composite keys
+Missing product names,6,0,Drop rows with missing product_name
+Non-positive quantities,4,0,Drop rows with quantity <= 0
+Non-delivered order statuses,Present in clean file,Excluded from sales analysis,Filter to Delivered for sales metrics

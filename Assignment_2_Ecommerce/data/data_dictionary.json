@@ -1,0 +1,90 @@
+[
+  {
+    "Field": "order_id",
+    "Meaning": "Order identifier",
+    "Type": "String",
+    "Unit": "ID",
+    "Allowed values / rule": "Non-empty",
+    "Missing allowed?": "No"
+  },
+  {
+    "Field": "order_date",
+    "Meaning": "Date order was placed",
+    "Type": "Date (ISO string)",
+    "Unit": "Date",
+    "Allowed values / rule": "Valid date in 2025",
+    "Missing allowed?": "No"
+  },
+  {
+    "Field": "customer_id",
+    "Meaning": "Customer identifier",
+    "Type": "String",
+    "Unit": "ID",
+    "Allowed values / rule": "Must match customer master",
+    "Missing allowed?": "No"
+  },
+  {
+    "Field": "product_id",
+    "Meaning": "Product identifier",
+    "Type": "String",
+    "Unit": "ID",
+    "Allowed values / rule": "Must match product master",
+    "Missing allowed?": "No"
+  },
+  {
+    "Field": "product_name",
+    "Meaning": "Product description",
+    "Type": "String",
+    "Unit": "Text",
+    "Allowed values / rule": "Non-empty",
+    "Missing allowed?": "No"
+  },
+  {
+    "Field": "quantity",
+    "Meaning": "Units purchased on this line",
+    "Type": "Integer",
+    "Unit": "Units",
+    "Allowed values / rule": "Greater than 0",
+    "Missing allowed?": "No"
+  },
+  {
+    "Field": "unit_price_inr",
+    "Meaning": "Unit selling price before discount",
+    "Type": "Number",
+    "Unit": "INR/unit",
+    "Allowed values / rule": "Greater than 0",
+    "Missing allowed?": "No"
+  },
+  {
+    "Field": "discount_pct",
+    "Meaning": "Discount percentage",
+    "Type": "Number",
+    "Unit": "Percent",
+    "Allowed values / rule": "0 to 100",
+    "Missing allowed?": "No"
+  },
+  {
+    "Field": "revenue_inr",
+    "Meaning": "Net line revenue after discount",
+    "Type": "Number",
+    "Unit": "INR",
+    "Allowed values / rule": "quantity × unit price × (1-discount)",
+    "Missing allowed?": "No"
+  },
+  {
+    "Field": "country",
+    "Meaning": "Customer country",
+    "Type": "String",
+    "Unit": "Category",
+    "Allowed values / rule": "Non-empty country name",
+    "Missing allowed?": "No"
+  },
+  {
+    "Field": "order_status",
+    "Meaning": "Order outcome",
+    "Type": "String",
+    "Unit": "Category",
+    "Allowed values / rule": "Delivered, Returned, Cancelled",
+    "Missing allowed?": "No"
+  }
+]

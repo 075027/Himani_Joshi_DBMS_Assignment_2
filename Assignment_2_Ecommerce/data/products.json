@@ -1,0 +1,62 @@
+[
+  {
+    "product_id": "P001",
+    "product_name": "Wireless Mouse",
+    "unit_price_inr": 499
+  },
+  {
+    "product_id": "P002",
+    "product_name": "Bluetooth Speaker",
+    "unit_price_inr": 1499
+  },
+  {
+    "product_id": "P003",
+    "product_name": "Laptop Stand",
+    "unit_price_inr": 899
+  },
+  {
+    "product_id": "P004",
+    "product_name": "USB-C Hub",
+    "unit_price_inr": 1299
+  },
+  {
+    "product_id": "P005",
+    "product_name": "Notebook Set",
+    "unit_price_inr": 299
+  },
+  {
+    "product_id": "P006",
+    "product_name": "Desk Lamp",
+    "unit_price_inr": 999
+  },
+  {
+    "product_id": "P007",
+    "product_name": "Water Bottle",
+    "unit_price_inr": 399
+  },
+  {
+    "product_id": "P008",
+    "product_name": "Phone Case",
+    "unit_price_inr": 249
+  },
+  {
+    "product_id": "P009",
+    "product_name": "Keyboard",
+    "unit_price_inr": 1799
+  },
+  {
+    "product_id": "P010",
+    "product_name": "Webcam",
+    "unit_price_inr": 2299
+  },
+  {
+    "product_id": "P011",
+    "product_name": "Backpack",
+    "unit_price_inr": 1599
+  },
+  {
+    "product_id": "P012",
+    "product_name": "Power Bank",
+    "unit_price_inr": 1199
+  }
+]

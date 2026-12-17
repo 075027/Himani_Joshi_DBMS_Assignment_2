@@ -1,0 +1,12 @@
+Field,Meaning,Type,Unit,Allowed values / rule,Missing allowed?
+order_id,Order identifier,String,ID,Non-empty,No
+order_date,Date order was placed,Date (ISO string),Date,Valid date in 2025,No
+customer_id,Customer identifier,String,ID,Must match customer master,No
+product_id,Product identifier,String,ID,Must match product master,No
+product_name,Product description,String,Text,Non-empty,No
+quantity,Units purchased on this line,Integer,Units,Greater than 0,No
+unit_price_inr,Unit selling price before discount,Number,INR/unit,Greater than 0,No
+discount_pct,Discount percentage,Number,Percent,0 to 100,No
+revenue_inr,Net line revenue after discount,Number,INR,quantity × unit price × (1-discount),No
+country,Customer country,String,Category,Non-empty country name,No
+order_status,Order outcome,String,Category,"Delivered, Returned, Cancelled",No

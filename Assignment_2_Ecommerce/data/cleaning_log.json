@@ -1,0 +1,26 @@
+[
+  {
+    "Issue": "Duplicate order-product lines",
+    "Before": "8",
+    "After": "0",
+    "Action": "Drop duplicate composite keys"
+  },
+  {
+    "Issue": "Missing product names",
+    "Before": "6",
+    "After": "0",
+    "Action": "Drop rows with missing product_name"
+  },
+  {
+    "Issue": "Non-positive quantities",
+    "Before": "4",
+    "After": "0",
+    "Action": "Drop rows with quantity <= 0"
+  },
+  {
+    "Issue": "Non-delivered order statuses",
+    "Before": "Present in clean file",
+    "After": "Excluded from sales analysis",
+    "Action": "Filter to Delivered for sales metrics"
+  }
+]

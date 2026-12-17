@@ -1,0 +1,1802 @@
+[
+  {
+    "customer_id": "CUST0293",
+    "total_spend_inr": 77976.9,
+    "order_count": 12,
+    "units_bought": 69
+  },
+  {
+    "customer_id": "CUST0188",
+    "total_spend_inr": 76480.4,
+    "order_count": 12,
+    "units_bought": 73
+  },
+  {
+    "customer_id": "CUST0136",
+    "total_spend_inr": 75982.5,
+    "order_count": 10,
+    "units_bought": 71
+  },
+  {
+    "customer_id": "CUST0014",
+    "total_spend_inr": 71899.1,
+    "order_count": 11,
+    "units_bought": 71
+  },
+  {
+    "customer_id": "CUST0077",
+    "total_spend_inr": 69189.3,
+    "order_count": 12,
+    "units_bought": 65
+  },
+  {
+    "customer_id": "CUST0261",
+    "total_spend_inr": 67743.15,
+    "order_count": 12,
+    "units_bought": 55
+  },
+  {
+    "customer_id": "CUST0162",
+    "total_spend_inr": 64456.45,
+    "order_count": 7,
+    "units_bought": 54
+  },
+  {
+    "customer_id": "CUST0142",
+    "total_spend_inr": 64400.8,
+    "order_count": 12,
+    "units_bought": 58
+  },
+  {
+    "customer_id": "CUST0019",
+    "total_spend_inr": 63917.75,
+    "order_count": 10,
+    "units_bought": 66
+  },
+  {
+    "customer_id": "CUST0252",
+    "total_spend_inr": 63786.8,
+    "order_count": 12,
+    "units_bought": 51
+  },
+  {
+    "customer_id": "CUST0092",
+    "total_spend_inr": 63660.0,
+    "order_count": 8,
+    "units_bought": 47
+  },
+  {
+    "customer_id": "CUST0262",
+    "total_spend_inr": 62849.9,
+    "order_count": 11,
+    "units_bought": 59
+  },
+  {
+    "customer_id": "CUST0292",
+    "total_spend_inr": 62639.75,
+    "order_count": 10,
+    "units_bought": 49
+  },
+  {
+    "customer_id": "CUST0268",
+    "total_spend_inr": 61759.65,
+    "order_count": 8,
+    "units_bought": 54
+  },
+  {
+    "customer_id": "CUST0172",
+    "total_spend_inr": 61490.25,
+    "order_count": 9,
+    "units_bought": 58
+  },
+  {
+    "customer_id": "CUST0058",
+    "total_spend_inr": 60584.05,
+    "order_count": 15,
+    "units_bought": 56
+  },
+  {
+    "customer_id": "CUST0029",
+    "total_spend_inr": 59579.7,
+    "order_count": 14,
+    "units_bought": 70
+  },
+  {
+    "customer_id": "CUST0064",
+    "total_spend_inr": 59230.15,
+    "order_count": 14,
+    "units_bought": 64
+  },
+  {
+    "customer_id": "CUST0090",
+    "total_spend_inr": 59042.0,
+    "order_count": 10,
+    "units_bought": 50
+  },
+  {
+    "customer_id": "CUST0036",
+    "total_spend_inr": 58817.3,
+    "order_count": 9,
+    "units_bought": 50
+  },
+  {
+    "customer_id": "CUST0184",
+    "total_spend_inr": 58583.549999999996,
+    "order_count": 10,
+    "units_bought": 55
+  },
+  {
+    "customer_id": "CUST0194",
+    "total_spend_inr": 58219.65,
+    "order_count": 10,
+    "units_bought": 53
+  },
+  {
+    "customer_id": "CUST0050",
+    "total_spend_inr": 57956.6,
+    "order_count": 14,
+    "units_bought": 62
+  },
+  {
+    "customer_id": "CUST0113",
+    "total_spend_inr": 57700.7,
+    "order_count": 13,
+    "units_bought": 60
+  },
+  {
+    "customer_id": "CUST0173",
+    "total_spend_inr": 57691.7,
+    "order_count": 10,
+    "units_bought": 57
+  },
+  {
+    "customer_id": "CUST0154",
+    "total_spend_inr": 57662.75,
+    "order_count": 10,
+    "units_bought": 63
+  },
+  {
+    "customer_id": "CUST0221",
+    "total_spend_inr": 57636.35,
+    "order_count": 9,
+    "units_bought": 48
+  },
+  {
+    "customer_id": "CUST0042",
+    "total_spend_inr": 57459.25,
+    "order_count": 11,
+    "units_bought": 54
+  },
+  {
+    "customer_id": "CUST0107",
+    "total_spend_inr": 57438.35,
+    "order_count": 10,
+    "units_bought": 59
+  },
+  {
+    "customer_id": "CUST0245",
+    "total_spend_inr": 56917.25,
+    "order_count": 9,
+    "units_bought": 49
+  },
+  {
+    "customer_id": "CUST0022",
+    "total_spend_inr": 56494.8,
+    "order_count": 10,
+    "units_bought": 51
+  },
+  {
+    "customer_id": "CUST0069",
+    "total_spend_inr": 56241.25,
+    "order_count": 7,
+    "units_bought": 41
+  },
+  {
+    "customer_id": "CUST0063",
+    "total_spend_inr": 55788.8,
+    "order_count": 13,
+    "units_bought": 52
+  },
+  {
+    "customer_id": "CUST0288",
+    "total_spend_inr": 54781.65,
+    "order_count": 9,
+    "units_bought": 46
+  },
+  {
+    "customer_id": "CUST0076",
+    "total_spend_inr": 54292.0,
+    "order_count": 13,
+    "units_bought": 48
+  },
+  {
+    "customer_id": "CUST0281",
+    "total_spend_inr": 54048.95,
+    "order_count": 10,
+    "units_bought": 49
+  },
+  {
+    "customer_id": "CUST0195",
+    "total_spend_inr": 54024.450000000004,
+    "order_count": 13,
+    "units_bought": 44
+  },
+  {
+    "customer_id": "CUST0099",
+    "total_spend_inr": 53688.65,
+    "order_count": 8,
+    "units_bought": 42
+  },
+  {
+    "customer_id": "CUST0197",
+    "total_spend_inr": 53651.05,
+    "order_count": 9,
+    "units_bought": 47
+  },
+  {
+    "customer_id": "CUST0196",
+    "total_spend_inr": 53442.6,
+    "order_count": 12,
+    "units_bought": 46
+  },
+  {
+    "customer_id": "CUST0045",
+    "total_spend_inr": 53339.3,
+    "order_count": 12,
+    "units_bought": 53
+  },
+  {
+    "customer_id": "CUST0087",
+    "total_spend_inr": 53232.55,
+    "order_count": 11,
+    "units_bought": 56
+  },
+  {
+    "customer_id": "CUST0213",
+    "total_spend_inr": 53010.9,
+    "order_count": 11,
+    "units_bought": 46
+  },
+  {
+    "customer_id": "CUST0015",
+    "total_spend_inr": 52789.3,
+    "order_count": 9,
+    "units_bought": 50
+  },
+  {
+    "customer_id": "CUST0210",
+    "total_spend_inr": 52678.35,
+    "order_count": 9,
+    "units_bought": 50
+  },
+  {
+    "customer_id": "CUST0225",
+    "total_spend_inr": 52616.75,
+    "order_count": 14,
+    "units_bought": 60
+  },
+  {
+    "customer_id": "CUST0068",
+    "total_spend_inr": 52101.4,
+    "order_count": 9,
+    "units_bought": 46
+  },
+  {
+    "customer_id": "CUST0265",
+    "total_spend_inr": 52083.549999999996,
+    "order_count": 10,
+    "units_bought": 44
+  },
+  {
+    "customer_id": "CUST0193",
+    "total_spend_inr": 52012.5,
+    "order_count": 11,
+    "units_bought": 60
+  },
+  {
+    "customer_id": "CUST0226",
+    "total_spend_inr": 51814.15,
+    "order_count": 9,
+    "units_bought": 48
+  },
+  {
+    "customer_id": "CUST0112",
+    "total_spend_inr": 51659.25,
+    "order_count": 13,
+    "units_bought": 54
+  },
+  {
+    "customer_id": "CUST0280",
+    "total_spend_inr": 51597.05,
+    "order_count": 9,
+    "units_bought": 42
+  },
+  {
+    "customer_id": "CUST0033",
+    "total_spend_inr": 51362.1,
+    "order_count": 10,
+    "units_bought": 41
+  },
+  {
+    "customer_id": "CUST0186",
+    "total_spend_inr": 51195.15,
+    "order_count": 7,
+    "units_bought": 37
+  },
+  {
+    "customer_id": "CUST0101",
+    "total_spend_inr": 50144.5,
+    "order_count": 11,
+    "units_bought": 43
+  },
+  {
+    "customer_id": "CUST0040",
+    "total_spend_inr": 49989.049999999996,
+    "order_count": 7,
+    "units_bought": 44
+  },
+  {
+    "customer_id": "CUST0230",
+    "total_spend_inr": 49722.75,
+    "order_count": 11,
+    "units_bought": 55
+  },
+  {
+    "customer_id": "CUST0199",
+    "total_spend_inr": 49432.0,
+    "order_count": 10,
+    "units_bought": 57
+  },
+  {
+    "customer_id": "CUST0297",
+    "total_spend_inr": 49171.5,
+    "order_count": 7,
+    "units_bought": 41
+  },
+  {
+    "customer_id": "CUST0176",
+    "total_spend_inr": 49137.15,
+    "order_count": 11,
+    "units_bought": 47
+  },
+  {
+    "customer_id": "CUST0119",
+    "total_spend_inr": 48810.85,
+    "order_count": 10,
+    "units_bought": 52
+  },
+  {
+    "customer_id": "CUST0144",
+    "total_spend_inr": 48547.5,
+    "order_count": 7,
+    "units_bought": 42
+  },
+  {
+    "customer_id": "CUST0158",
+    "total_spend_inr": 48417.6,
+    "order_count": 6,
+    "units_bought": 44
+  },
+  {
+    "customer_id": "CUST0025",
+    "total_spend_inr": 48381.75,
+    "order_count": 7,
+    "units_bought": 46
+  },
+  {
+    "customer_id": "CUST0181",
+    "total_spend_inr": 48381.4,
+    "order_count": 8,
+    "units_bought": 35
+  },
+  {
+    "customer_id": "CUST0048",
+    "total_spend_inr": 48176.75,
+    "order_count": 7,
+    "units_bought": 40
+  },
+  {
+    "customer_id": "CUST0157",
+    "total_spend_inr": 48098.95,
+    "order_count": 7,
+    "units_bought": 43
+  },
+  {
+    "customer_id": "CUST0011",
+    "total_spend_inr": 48036.45,
+    "order_count": 7,
+    "units_bought": 44
+  },
+  {
+    "customer_id": "CUST0164",
+    "total_spend_inr": 47983.95,
+    "order_count": 9,
+    "units_bought": 44
+  },
+  {
+    "customer_id": "CUST0130",
+    "total_spend_inr": 47888.45,
+    "order_count": 8,
+    "units_bought": 39
+  },
+  {
+    "customer_id": "CUST0139",
+    "total_spend_inr": 47790.799999999996,
+    "order_count": 7,
+    "units_bought": 39
+  },
+  {
+    "customer_id": "CUST0166",
+    "total_spend_inr": 47784.1,
+    "order_count": 9,
+    "units_bought": 49
+  },
+  {
+    "customer_id": "CUST0259",
+    "total_spend_inr": 47722.15,
+    "order_count": 9,
+    "units_bought": 46
+  },
+  {
+    "customer_id": "CUST0214",
+    "total_spend_inr": 47459.15,
+    "order_count": 8,
+    "units_bought": 43
+  },
+  {
+    "customer_id": "CUST0160",
+    "total_spend_inr": 47212.5,
+    "order_count": 9,
+    "units_bought": 53
+  },
+  {
+    "customer_id": "CUST0234",
+    "total_spend_inr": 47106.2,
+    "order_count": 9,
+    "units_bought": 52
+  },
+  {
+    "customer_id": "CUST0103",
+    "total_spend_inr": 46907.799999999996,
+    "order_count": 7,
+    "units_bought": 50
+  },
+  {
+    "customer_id": "CUST0223",
+    "total_spend_inr": 46856.6,
+    "order_count": 8,
+    "units_bought": 46
+  },
+  {
+    "customer_id": "CUST0138",
+    "total_spend_inr": 46620.35,
+    "order_count": 9,
+    "units_bought": 54
+  },
+  {
+    "customer_id": "CUST0147",
+    "total_spend_inr": 46546.1,
+    "order_count": 9,
+    "units_bought": 47
+  },
+  {
+    "customer_id": "CUST0051",
+    "total_spend_inr": 45744.4,
+    "order_count": 10,
+    "units_bought": 42
+  },
+  {
+    "customer_id": "CUST0254",
+    "total_spend_inr": 45649.35,
+    "order_count": 8,
+    "units_bought": 39
+  },
+  {
+    "customer_id": "CUST0277",
+    "total_spend_inr": 45223.05,
+    "order_count": 10,
+    "units_bought": 34
+  },
+  {
+    "customer_id": "CUST0124",
+    "total_spend_inr": 45021.6,
+    "order_count": 6,
+    "units_bought": 46
+  },
+  {
+    "customer_id": "CUST0122",
+    "total_spend_inr": 44970.85,
+    "order_count": 9,
+    "units_bought": 43
+  },
+  {
+    "customer_id": "CUST0084",
+    "total_spend_inr": 44913.9,
+    "order_count": 7,
+    "units_bought": 38
+  },
+  {
+    "customer_id": "CUST0135",
+    "total_spend_inr": 44906.4,
+    "order_count": 11,
+    "units_bought": 47
+  },
+  {
+    "customer_id": "CUST0070",
+    "total_spend_inr": 44504.35,
+    "order_count": 9,
+    "units_bought": 48
+  },
+  {
+    "customer_id": "CUST0227",
+    "total_spend_inr": 44446.299999999996,
+    "order_count": 7,
+    "units_bought": 41
+  },
+  {
+    "customer_id": "CUST0200",
+    "total_spend_inr": 44414.05,
+    "order_count": 8,
+    "units_bought": 48
+  },
+  {
+    "customer_id": "CUST0272",
+    "total_spend_inr": 44268.25,
+    "order_count": 9,
+    "units_bought": 33
+  },
+  {
+    "customer_id": "CUST0062",
+    "total_spend_inr": 44024.45,
+    "order_count": 7,
+    "units_bought": 38
+  },
+  {
+    "customer_id": "CUST0206",
+    "total_spend_inr": 43857.75,
+    "order_count": 11,
+    "units_bought": 40
+  },
+  {
+    "customer_id": "CUST0035",
+    "total_spend_inr": 43811.9,
+    "order_count": 9,
+    "units_bought": 51
+  },
+  {
+    "customer_id": "CUST0008",
+    "total_spend_inr": 43466.4,
+    "order_count": 5,
+    "units_bought": 35
+  },
+  {
+    "customer_id": "CUST0239",
+    "total_spend_inr": 43350.8,
+    "order_count": 7,
+    "units_bought": 41
+  },
+  {
+    "customer_id": "CUST0267",
+    "total_spend_inr": 43335.4,
+    "order_count": 8,
+    "units_bought": 37
+  },
+  {
+    "customer_id": "CUST0264",
+    "total_spend_inr": 43317.45,
+    "order_count": 10,
+    "units_bought": 43
+  },
+  {
+    "customer_id": "CUST0185",
+    "total_spend_inr": 43138.5,
+    "order_count": 10,
+    "units_bought": 47
+  },
+  {
+    "customer_id": "CUST0071",
+    "total_spend_inr": 42939.45,
+    "order_count": 9,
+    "units_bought": 39
+  },
+  {
+    "customer_id": "CUST0150",
+    "total_spend_inr": 42451.049999999996,
+    "order_count": 7,
+    "units_bought": 40
+  },
+  {
+    "customer_id": "CUST0271",
+    "total_spend_inr": 42400.85,
+    "order_count": 9,
+    "units_bought": 46
+  },
+  {
+    "customer_id": "CUST0257",
+    "total_spend_inr": 42400.45,
+    "order_count": 12,
+    "units_bought": 37
+  },
+  {
+    "customer_id": "CUST0278",
+    "total_spend_inr": 42273.05,
+    "order_count": 8,
+    "units_bought": 36
+  },
+  {
+    "customer_id": "CUST0238",
+    "total_spend_inr": 42175.4,
+    "order_count": 9,
+    "units_bought": 42
+  },
+  {
+    "customer_id": "CUST0270",
+    "total_spend_inr": 41907.45,
+    "order_count": 10,
+    "units_bought": 53
+  },
+  {
+    "customer_id": "CUST0038",
+    "total_spend_inr": 41871.75,
+    "order_count": 9,
+    "units_bought": 38
+  },
+  {
+    "customer_id": "CUST0041",
+    "total_spend_inr": 41764.95,
+    "order_count": 10,
+    "units_bought": 43
+  },
+  {
+    "customer_id": "CUST0089",
+    "total_spend_inr": 41581.45,
+    "order_count": 9,
+    "units_bought": 41
+  },
+  {
+    "customer_id": "CUST0100",
+    "total_spend_inr": 41103.75,
+    "order_count": 9,
+    "units_bought": 45
+  },
+  {
+    "customer_id": "CUST0232",
+    "total_spend_inr": 41077.200000000004,
+    "order_count": 8,
+    "units_bought": 30
+  },
+  {
+    "customer_id": "CUST0190",
+    "total_spend_inr": 41067.9,
+    "order_count": 8,
+    "units_bought": 40
+  },
+  {
+    "customer_id": "CUST0201",
+    "total_spend_inr": 40974.35,
+    "order_count": 9,
+    "units_bought": 44
+  },
+  {
+    "customer_id": "CUST0132",
+    "total_spend_inr": 40927.75,
+    "order_count": 10,
+    "units_bought": 44
+  },
+  {
+    "customer_id": "CUST0059",
+    "total_spend_inr": 40920.75,
+    "order_count": 8,
+    "units_bought": 36
+  },
+  {
+    "customer_id": "CUST0296",
+    "total_spend_inr": 40851.65,
+    "order_count": 9,
+    "units_bought": 41
+  },
+  {
+    "customer_id": "CUST0061",
+    "total_spend_inr": 40779.95,
+    "order_count": 9,
+    "units_bought": 43
+  },
+  {
+    "customer_id": "CUST0168",
+    "total_spend_inr": 39931.2,
+    "order_count": 10,
+    "units_bought": 42
+  },
+  {
+    "customer_id": "CUST0191",
+    "total_spend_inr": 39736.2,
+    "order_count": 10,
+    "units_bought": 35
+  },
+  {
+    "customer_id": "CUST0012",
+    "total_spend_inr": 39288.6,
+    "order_count": 10,
+    "units_bought": 45
+  },
+  {
+    "customer_id": "CUST0137",
+    "total_spend_inr": 39044.15,
+    "order_count": 9,
+    "units_bought": 39
+  },
+  {
+    "customer_id": "CUST0149",
+    "total_spend_inr": 39035.75,
+    "order_count": 9,
+    "units_bought": 38
+  },
+  {
+    "customer_id": "CUST0053",
+    "total_spend_inr": 38805.95,
+    "order_count": 10,
+    "units_bought": 53
+  },
+  {
+    "customer_id": "CUST0065",
+    "total_spend_inr": 38741.4,
+    "order_count": 9,
+    "units_bought": 40
+  },
+  {
+    "customer_id": "CUST0178",
+    "total_spend_inr": 38736.3,
+    "order_count": 8,
+    "units_bought": 40
+  },
+  {
+    "customer_id": "CUST0240",
+    "total_spend_inr": 38189.6,
+    "order_count": 8,
+    "units_bought": 33
+  },
+  {
+    "customer_id": "CUST0282",
+    "total_spend_inr": 38008.45,
+    "order_count": 7,
+    "units_bought": 33
+  },
+  {
+    "customer_id": "CUST0242",
+    "total_spend_inr": 37932.75,
+    "order_count": 10,
+    "units_bought": 43
+  },
+  {
+    "customer_id": "CUST0083",
+    "total_spend_inr": 37770.2,
+    "order_count": 7,
+    "units_bought": 33
+  },
+  {
+    "customer_id": "CUST0085",
+    "total_spend_inr": 37650.6,
+    "order_count": 8,
+    "units_bought": 31
+  },
+  {
+    "customer_id": "CUST0111",
+    "total_spend_inr": 37314.55,
+    "order_count": 7,
+    "units_bought": 37
+  },
+  {
+    "customer_id": "CUST0284",
+    "total_spend_inr": 37303.55,
+    "order_count": 7,
+    "units_bought": 39
+  },
+  {
+    "customer_id": "CUST0096",
+    "total_spend_inr": 37192.65,
+    "order_count": 11,
+    "units_bought": 46
+  },
+  {
+    "customer_id": "CUST0043",
+    "total_spend_inr": 36766.0,
+    "order_count": 5,
+    "units_bought": 32
+  },
+  {
+    "customer_id": "CUST0208",
+    "total_spend_inr": 36665.05,
+    "order_count": 8,
+    "units_bought": 32
+  },
+  {
+    "customer_id": "CUST0300",
+    "total_spend_inr": 36215.4,
+    "order_count": 7,
+    "units_bought": 31
+  },
+  {
+    "customer_id": "CUST0174",
+    "total_spend_inr": 36004.05,
+    "order_count": 10,
+    "units_bought": 39
+  },
+  {
+    "customer_id": "CUST0017",
+    "total_spend_inr": 35963.25,
+    "order_count": 9,
+    "units_bought": 34
+  },
+  {
+    "customer_id": "CUST0207",
+    "total_spend_inr": 35920.8,
+    "order_count": 9,
+    "units_bought": 41
+  },
+  {
+    "customer_id": "CUST0024",
+    "total_spend_inr": 35735.75,
+    "order_count": 9,
+    "units_bought": 42
+  },
+  {
+    "customer_id": "CUST0192",
+    "total_spend_inr": 35683.5,
+    "order_count": 8,
+    "units_bought": 39
+  },
+  {
+    "customer_id": "CUST0187",
+    "total_spend_inr": 35631.8,
+    "order_count": 9,
+    "units_bought": 41
+  },
+  {
+    "customer_id": "CUST0269",
+    "total_spend_inr": 35423.1,
+    "order_count": 9,
+    "units_bought": 33
+  },
+  {
+    "customer_id": "CUST0287",
+    "total_spend_inr": 35364.6,
+    "order_count": 12,
+    "units_bought": 48
+  },
+  {
+    "customer_id": "CUST0134",
+    "total_spend_inr": 35362.65,
+    "order_count": 5,
+    "units_bought": 29
+  },
+  {
+    "customer_id": "CUST0108",
+    "total_spend_inr": 35221.35,
+    "order_count": 9,
+    "units_bought": 43
+  },
+  {
+    "customer_id": "CUST0120",
+    "total_spend_inr": 35098.049999999996,
+    "order_count": 6,
+    "units_bought": 32
+  },
+  {
+    "customer_id": "CUST0148",
+    "total_spend_inr": 35055.4,
+    "order_count": 9,
+    "units_bought": 31
+  },
+  {
+    "customer_id": "CUST0273",
+    "total_spend_inr": 34912.0,
+    "order_count": 8,
+    "units_bought": 35
+  },
+  {
+    "customer_id": "CUST0129",
+    "total_spend_inr": 34842.8,
+    "order_count": 8,
+    "units_bought": 47
+  },
+  {
+    "customer_id": "CUST0249",
+    "total_spend_inr": 34835.85,
+    "order_count": 6,
+    "units_bought": 37
+  },
+  {
+    "customer_id": "CUST0131",
+    "total_spend_inr": 34786.6,
+    "order_count": 6,
+    "units_bought": 36
+  },
+  {
+    "customer_id": "CUST0151",
+    "total_spend_inr": 34685.75,
+    "order_count": 6,
+    "units_bought": 33
+  },
+  {
+    "customer_id": "CUST0121",
+    "total_spend_inr": 34472.35,
+    "order_count": 5,
+    "units_bought": 29
+  },
+  {
+    "customer_id": "CUST0128",
+    "total_spend_inr": 34457.8,
+    "order_count": 7,
+    "units_bought": 32
+  },
+  {
+    "customer_id": "CUST0146",
+    "total_spend_inr": 34416.95,
+    "order_count": 8,
+    "units_bought": 38
+  },
+  {
+    "customer_id": "CUST0212",
+    "total_spend_inr": 34305.05,
+    "order_count": 6,
+    "units_bought": 27
+  },
+  {
+    "customer_id": "CUST0189",
+    "total_spend_inr": 34139.9,
+    "order_count": 7,
+    "units_bought": 32
+  },
+  {
+    "customer_id": "CUST0013",
+    "total_spend_inr": 33901.75,
+    "order_count": 9,
+    "units_bought": 36
+  },
+  {
+    "customer_id": "CUST0250",
+    "total_spend_inr": 33895.9,
+    "order_count": 11,
+    "units_bought": 42
+  },
+  {
+    "customer_id": "CUST0251",
+    "total_spend_inr": 33892.65,
+    "order_count": 6,
+    "units_bought": 34
+  },
+  {
+    "customer_id": "CUST0183",
+    "total_spend_inr": 33839.15,
+    "order_count": 10,
+    "units_bought": 42
+  },
+  {
+    "customer_id": "CUST0222",
+    "total_spend_inr": 33835.9,
+    "order_count": 9,
+    "units_bought": 34
+  },
+  {
+    "customer_id": "CUST0115",
+    "total_spend_inr": 33653.7,
+    "order_count": 6,
+    "units_bought": 28
+  },
+  {
+    "customer_id": "CUST0094",
+    "total_spend_inr": 33578.2,
+    "order_count": 7,
+    "units_bought": 28
+  },
+  {
+    "customer_id": "CUST0294",
+    "total_spend_inr": 33402.2,
+    "order_count": 9,
+    "units_bought": 44
+  },
+  {
+    "customer_id": "CUST0231",
+    "total_spend_inr": 33388.85,
+    "order_count": 10,
+    "units_bought": 44
+  },
+  {
+    "customer_id": "CUST0081",
+    "total_spend_inr": 33217.85,
+    "order_count": 9,
+    "units_bought": 40
+  },
+  {
+    "customer_id": "CUST0218",
+    "total_spend_inr": 33186.1,
+    "order_count": 6,
+    "units_bought": 25
+  },
+  {
+    "customer_id": "CUST0010",
+    "total_spend_inr": 32879.1,
+    "order_count": 9,
+    "units_bought": 33
+  },
+  {
+    "customer_id": "CUST0093",
+    "total_spend_inr": 32692.95,
+    "order_count": 8,
+    "units_bought": 33
+  },
+  {
+    "customer_id": "CUST0209",
+    "total_spend_inr": 32494.0,
+    "order_count": 7,
+    "units_bought": 39
+  },
+  {
+    "customer_id": "CUST0030",
+    "total_spend_inr": 32410.850000000002,
+    "order_count": 7,
+    "units_bought": 31
+  },
+  {
+    "customer_id": "CUST0104",
+    "total_spend_inr": 32401.25,
+    "order_count": 4,
+    "units_bought": 34
+  },
+  {
+    "customer_id": "CUST0088",
+    "total_spend_inr": 32388.05,
+    "order_count": 5,
+    "units_bought": 28
+  },
+  {
+    "customer_id": "CUST0153",
+    "total_spend_inr": 32330.350000000002,
+    "order_count": 8,
+    "units_bought": 36
+  },
+  {
+    "customer_id": "CUST0182",
+    "total_spend_inr": 32289.3,
+    "order_count": 7,
+    "units_bought": 39
+  },
+  {
+    "customer_id": "CUST0215",
+    "total_spend_inr": 32180.4,
+    "order_count": 6,
+    "units_bought": 31
+  },
+  {
+    "customer_id": "CUST0001",
+    "total_spend_inr": 32009.05,
+    "order_count": 11,
+    "units_bought": 44
+  },
+  {
+    "customer_id": "CUST0248",
+    "total_spend_inr": 31776.25,
+    "order_count": 6,
+    "units_bought": 30
+  },
+  {
+    "customer_id": "CUST0286",
+    "total_spend_inr": 31185.1,
+    "order_count": 7,
+    "units_bought": 29
+  },
+  {
+    "customer_id": "CUST0027",
+    "total_spend_inr": 30871.15,
+    "order_count": 6,
+    "units_bought": 25
+  },
+  {
+    "customer_id": "CUST0109",
+    "total_spend_inr": 30850.6,
+    "order_count": 8,
+    "units_bought": 36
+  },
+  {
+    "customer_id": "CUST0141",
+    "total_spend_inr": 30808.35,
+    "order_count": 7,
+    "units_bought": 28
+  },
+  {
+    "customer_id": "CUST0046",
+    "total_spend_inr": 30704.9,
+    "order_count": 8,
+    "units_bought": 34
+  },
+  {
+    "customer_id": "CUST0165",
+    "total_spend_inr": 30493.5,
+    "order_count": 6,
+    "units_bought": 28
+  },
+  {
+    "customer_id": "CUST0243",
+    "total_spend_inr": 30221.2,
+    "order_count": 8,
+    "units_bought": 31
+  },
+  {
+    "customer_id": "CUST0056",
+    "total_spend_inr": 30199.55,
+    "order_count": 6,
+    "units_bought": 27
+  },
+  {
+    "customer_id": "CUST0290",
+    "total_spend_inr": 30107.7,
+    "order_count": 6,
+    "units_bought": 24
+  },
+  {
+    "customer_id": "CUST0126",
+    "total_spend_inr": 30075.9,
+    "order_count": 7,
+    "units_bought": 28
+  },
+  {
+    "customer_id": "CUST0007",
+    "total_spend_inr": 29776.05,
+    "order_count": 7,
+    "units_bought": 31
+  },
+  {
+    "customer_id": "CUST0118",
+    "total_spend_inr": 29606.1,
+    "order_count": 8,
+    "units_bought": 36
+  },
+  {
+    "customer_id": "CUST0233",
+    "total_spend_inr": 29586.05,
+    "order_count": 9,
+    "units_bought": 37
+  },
+  {
+    "customer_id": "CUST0241",
+    "total_spend_inr": 29541.45,
+    "order_count": 8,
+    "units_bought": 36
+  },
+  {
+    "customer_id": "CUST0155",
+    "total_spend_inr": 29322.45,
+    "order_count": 8,
+    "units_bought": 29
+  },
+  {
+    "customer_id": "CUST0020",
+    "total_spend_inr": 29306.8,
+    "order_count": 5,
+    "units_bought": 25
+  },
+  {
+    "customer_id": "CUST0258",
+    "total_spend_inr": 28858.45,
+    "order_count": 8,
+    "units_bought": 34
+  },
+  {
+    "customer_id": "CUST0052",
+    "total_spend_inr": 28702.449999999997,
+    "order_count": 5,
+    "units_bought": 28
+  },
+  {
+    "customer_id": "CUST0073",
+    "total_spend_inr": 28560.45,
+    "order_count": 7,
+    "units_bought": 37
+  },
+  {
+    "customer_id": "CUST0253",
+    "total_spend_inr": 28479.7,
+    "order_count": 9,
+    "units_bought": 38
+  },
+  {
+    "customer_id": "CUST0177",
+    "total_spend_inr": 28457.4,
+    "order_count": 8,
+    "units_bought": 21
+  },
+  {
+    "customer_id": "CUST0143",
+    "total_spend_inr": 28401.85,
+    "order_count": 9,
+    "units_bought": 32
+  },
+  {
+    "customer_id": "CUST0228",
+    "total_spend_inr": 28275.8,
+    "order_count": 10,
+    "units_bought": 36
+  },
+  {
+    "customer_id": "CUST0031",
+    "total_spend_inr": 27976.65,
+    "order_count": 6,
+    "units_bought": 24
+  },
+  {
+    "customer_id": "CUST0114",
+    "total_spend_inr": 27966.85,
+    "order_count": 5,
+    "units_bought": 24
+  },
+  {
+    "customer_id": "CUST0169",
+    "total_spend_inr": 27738.25,
+    "order_count": 6,
+    "units_bought": 28
+  },
+  {
+    "customer_id": "CUST0074",
+    "total_spend_inr": 27732.8,
+    "order_count": 6,
+    "units_bought": 26
+  },
+  {
+    "customer_id": "CUST0047",
+    "total_spend_inr": 27728.2,
+    "order_count": 5,
+    "units_bought": 24
+  },
+  {
+    "customer_id": "CUST0004",
+    "total_spend_inr": 27566.15,
+    "order_count": 5,
+    "units_bought": 26
+  },
+  {
+    "customer_id": "CUST0026",
+    "total_spend_inr": 27542.9,
+    "order_count": 9,
+    "units_bought": 34
+  },
+  {
+    "customer_id": "CUST0055",
+    "total_spend_inr": 27360.6,
+    "order_count": 9,
+    "units_bought": 26
+  },
+  {
+    "customer_id": "CUST0170",
+    "total_spend_inr": 27357.8,
+    "order_count": 9,
+    "units_bought": 29
+  },
+  {
+    "customer_id": "CUST0080",
+    "total_spend_inr": 26944.65,
+    "order_count": 8,
+    "units_bought": 30
+  },
+  {
+    "customer_id": "CUST0117",
+    "total_spend_inr": 26523.4,
+    "order_count": 13,
+    "units_bought": 33
+  },
+  {
+    "customer_id": "CUST0095",
+    "total_spend_inr": 26507.3,
+    "order_count": 7,
+    "units_bought": 29
+  },
+  {
+    "customer_id": "CUST0216",
+    "total_spend_inr": 26131.2,
+    "order_count": 7,
+    "units_bought": 31
+  },
+  {
+    "customer_id": "CUST0244",
+    "total_spend_inr": 26110.95,
+    "order_count": 10,
+    "units_bought": 29
+  },
+  {
+    "customer_id": "CUST0018",
+    "total_spend_inr": 25899.95,
+    "order_count": 6,
+    "units_bought": 27
+  },
+  {
+    "customer_id": "CUST0145",
+    "total_spend_inr": 25872.7,
+    "order_count": 6,
+    "units_bought": 29
+  },
+  {
+    "customer_id": "CUST0123",
+    "total_spend_inr": 25836.25,
+    "order_count": 5,
+    "units_bought": 25
+  },
+  {
+    "customer_id": "CUST0203",
+    "total_spend_inr": 25789.25,
+    "order_count": 7,
+    "units_bought": 30
+  },
+  {
+    "customer_id": "CUST0255",
+    "total_spend_inr": 25730.7,
+    "order_count": 6,
+    "units_bought": 20
+  },
+  {
+    "customer_id": "CUST0075",
+    "total_spend_inr": 25535.05,
+    "order_count": 8,
+    "units_bought": 29
+  },
+  {
+    "customer_id": "CUST0066",
+    "total_spend_inr": 25534.399999999998,
+    "order_count": 7,
+    "units_bought": 25
+  },
+  {
+    "customer_id": "CUST0116",
+    "total_spend_inr": 25497.8,
+    "order_count": 5,
+    "units_bought": 23
+  },
+  {
+    "customer_id": "CUST0224",
+    "total_spend_inr": 25473.3,
+    "order_count": 7,
+    "units_bought": 29
+  },
+  {
+    "customer_id": "CUST0274",
+    "total_spend_inr": 25469.5,
+    "order_count": 6,
+    "units_bought": 27
+  },
+  {
+    "customer_id": "CUST0133",
+    "total_spend_inr": 25334.55,
+    "order_count": 9,
+    "units_bought": 27
+  },
+  {
+    "customer_id": "CUST0283",
+    "total_spend_inr": 25251.15,
+    "order_count": 5,
+    "units_bought": 20
+  },
+  {
+    "customer_id": "CUST0217",
+    "total_spend_inr": 25082.85,
+    "order_count": 6,
+    "units_bought": 24
+  },
+  {
+    "customer_id": "CUST0219",
+    "total_spend_inr": 25056.8,
+    "order_count": 9,
+    "units_bought": 31
+  },
+  {
+    "customer_id": "CUST0237",
+    "total_spend_inr": 24946.2,
+    "order_count": 7,
+    "units_bought": 31
+  },
+  {
+    "customer_id": "CUST0205",
+    "total_spend_inr": 24607.65,
+    "order_count": 3,
+    "units_bought": 18
+  },
+  {
+    "customer_id": "CUST0016",
+    "total_spend_inr": 24483.2,
+    "order_count": 8,
+    "units_bought": 23
+  },
+  {
+    "customer_id": "CUST0086",
+    "total_spend_inr": 24482.1,
+    "order_count": 6,
+    "units_bought": 24
+  },
+  {
+    "customer_id": "CUST0037",
+    "total_spend_inr": 24173.25,
+    "order_count": 8,
+    "units_bought": 26
+  },
+  {
+    "customer_id": "CUST0299",
+    "total_spend_inr": 24042.7,
+    "order_count": 6,
+    "units_bought": 29
+  },
+  {
+    "customer_id": "CUST0079",
+    "total_spend_inr": 24020.25,
+    "order_count": 5,
+    "units_bought": 22
+  },
+  {
+    "customer_id": "CUST0180",
+    "total_spend_inr": 23673.3,
+    "order_count": 6,
+    "units_bought": 26
+  },
+  {
+    "customer_id": "CUST0159",
+    "total_spend_inr": 23672.3,
+    "order_count": 10,
+    "units_bought": 30
+  },
+  {
+    "customer_id": "CUST0266",
+    "total_spend_inr": 23519.0,
+    "order_count": 6,
+    "units_bought": 23
+  },
+  {
+    "customer_id": "CUST0235",
+    "total_spend_inr": 23511.4,
+    "order_count": 8,
+    "units_bought": 25
+  },
+  {
+    "customer_id": "CUST0156",
+    "total_spend_inr": 23453.649999999998,
+    "order_count": 3,
+    "units_bought": 17
+  },
+  {
+    "customer_id": "CUST0247",
+    "total_spend_inr": 23427.55,
+    "order_count": 6,
+    "units_bought": 29
+  },
+  {
+    "customer_id": "CUST0260",
+    "total_spend_inr": 23049.8,
+    "order_count": 7,
+    "units_bought": 22
+  },
+  {
+    "customer_id": "CUST0263",
+    "total_spend_inr": 22847.4,
+    "order_count": 6,
+    "units_bought": 22
+  },
+  {
+    "customer_id": "CUST0279",
+    "total_spend_inr": 22782.85,
+    "order_count": 6,
+    "units_bought": 24
+  },
+  {
+    "customer_id": "CUST0179",
+    "total_spend_inr": 22760.3,
+    "order_count": 4,
+    "units_bought": 21
+  },
+  {
+    "customer_id": "CUST0028",
+    "total_spend_inr": 22718.0,
+    "order_count": 5,
+    "units_bought": 24
+  },
+  {
+    "customer_id": "CUST0078",
+    "total_spend_inr": 22705.95,
+    "order_count": 4,
+    "units_bought": 20
+  },
+  {
+    "customer_id": "CUST0097",
+    "total_spend_inr": 22670.3,
+    "order_count": 6,
+    "units_bought": 21
+  },
+  {
+    "customer_id": "CUST0127",
+    "total_spend_inr": 22613.45,
+    "order_count": 5,
+    "units_bought": 21
+  },
+  {
+    "customer_id": "CUST0002",
+    "total_spend_inr": 22365.95,
+    "order_count": 7,
+    "units_bought": 20
+  },
+  {
+    "customer_id": "CUST0211",
+    "total_spend_inr": 22032.95,
+    "order_count": 6,
+    "units_bought": 26
+  },
+  {
+    "customer_id": "CUST0044",
+    "total_spend_inr": 22026.0,
+    "order_count": 3,
+    "units_bought": 15
+  },
+  {
+    "customer_id": "CUST0220",
+    "total_spend_inr": 21692.8,
+    "order_count": 5,
+    "units_bought": 24
+  },
+  {
+    "customer_id": "CUST0204",
+    "total_spend_inr": 21421.1,
+    "order_count": 5,
+    "units_bought": 18
+  },
+  {
+    "customer_id": "CUST0256",
+    "total_spend_inr": 21189.8,
+    "order_count": 7,
+    "units_bought": 19
+  },
+  {
+    "customer_id": "CUST0009",
+    "total_spend_inr": 21131.8,
+    "order_count": 10,
+    "units_bought": 29
+  },
+  {
+    "customer_id": "CUST0198",
+    "total_spend_inr": 20905.45,
+    "order_count": 6,
+    "units_bought": 21
+  },
+  {
+    "customer_id": "CUST0039",
+    "total_spend_inr": 20799.75,
+    "order_count": 5,
+    "units_bought": 22
+  },
+  {
+    "customer_id": "CUST0049",
+    "total_spend_inr": 20663.25,
+    "order_count": 5,
+    "units_bought": 15
+  },
+  {
+    "customer_id": "CUST0034",
+    "total_spend_inr": 20399.4,
+    "order_count": 5,
+    "units_bought": 14
+  },
+  {
+    "customer_id": "CUST0152",
+    "total_spend_inr": 19879.5,
+    "order_count": 8,
+    "units_bought": 22
+  },
+  {
+    "customer_id": "CUST0236",
+    "total_spend_inr": 19603.75,
+    "order_count": 6,
+    "units_bought": 29
+  },
+  {
+    "customer_id": "CUST0285",
+    "total_spend_inr": 19444.25,
+    "order_count": 6,
+    "units_bought": 23
+  },
+  {
+    "customer_id": "CUST0021",
+    "total_spend_inr": 19286.5,
+    "order_count": 5,
+    "units_bought": 25
+  },
+  {
+    "customer_id": "CUST0032",
+    "total_spend_inr": 19280.25,
+    "order_count": 7,
+    "units_bought": 21
+  },
+  {
+    "customer_id": "CUST0163",
+    "total_spend_inr": 18967.95,
+    "order_count": 5,
+    "units_bought": 23
+  },
+  {
+    "customer_id": "CUST0060",
+    "total_spend_inr": 18368.95,
+    "order_count": 5,
+    "units_bought": 22
+  },
+  {
+    "customer_id": "CUST0023",
+    "total_spend_inr": 17992.9,
+    "order_count": 4,
+    "units_bought": 18
+  },
+  {
+    "customer_id": "CUST0003",
+    "total_spend_inr": 17643.4,
+    "order_count": 6,
+    "units_bought": 18
+  },
+  {
+    "customer_id": "CUST0161",
+    "total_spend_inr": 17496.05,
+    "order_count": 6,
+    "units_bought": 26
+  },
+  {
+    "customer_id": "CUST0167",
+    "total_spend_inr": 17150.0,
+    "order_count": 5,
+    "units_bought": 16
+  },
+  {
+    "customer_id": "CUST0072",
+    "total_spend_inr": 16786.1,
+    "order_count": 6,
+    "units_bought": 23
+  },
+  {
+    "customer_id": "CUST0110",
+    "total_spend_inr": 16508.0,
+    "order_count": 3,
+    "units_bought": 13
+  },
+  {
+    "customer_id": "CUST0091",
+    "total_spend_inr": 16232.9,
+    "order_count": 5,
+    "units_bought": 16
+  },
+  {
+    "customer_id": "CUST0291",
+    "total_spend_inr": 15668.150000000001,
+    "order_count": 3,
+    "units_bought": 13
+  },
+  {
+    "customer_id": "CUST0276",
+    "total_spend_inr": 15026.300000000001,
+    "order_count": 5,
+    "units_bought": 15
+  },
+  {
+    "customer_id": "CUST0298",
+    "total_spend_inr": 15004.400000000001,
+    "order_count": 4,
+    "units_bought": 17
+  },
+  {
+    "customer_id": "CUST0106",
+    "total_spend_inr": 14354.8,
+    "order_count": 4,
+    "units_bought": 16
+  },
+  {
+    "customer_id": "CUST0202",
+    "total_spend_inr": 13973.5,
+    "order_count": 5,
+    "units_bought": 18
+  },
+  {
+    "customer_id": "CUST0057",
+    "total_spend_inr": 13839.3,
+    "order_count": 4,
+    "units_bought": 17
+  },
+  {
+    "customer_id": "CUST0275",
+    "total_spend_inr": 13809.95,
+    "order_count": 4,
+    "units_bought": 16
+  },
+  {
+    "customer_id": "CUST0082",
+    "total_spend_inr": 13719.45,
+    "order_count": 5,
+    "units_bought": 14
+  },
+  {
+    "customer_id": "CUST0125",
+    "total_spend_inr": 13113.8,
+    "order_count": 6,
+    "units_bought": 17
+  },
+  {
+    "customer_id": "CUST0140",
+    "total_spend_inr": 12782.9,
+    "order_count": 5,
+    "units_bought": 13
+  },
+  {
+    "customer_id": "CUST0098",
+    "total_spend_inr": 12295.1,
+    "order_count": 5,
+    "units_bought": 14
+  },
+  {
+    "customer_id": "CUST0295",
+    "total_spend_inr": 11824.55,
+    "order_count": 3,
+    "units_bought": 11
+  },
+  {
+    "customer_id": "CUST0289",
+    "total_spend_inr": 11491.0,
+    "order_count": 3,
+    "units_bought": 9
+  },
+  {
+    "customer_id": "CUST0054",
+    "total_spend_inr": 10855.1,
+    "order_count": 3,
+    "units_bought": 11
+  },
+  {
+    "customer_id": "CUST0229",
+    "total_spend_inr": 10562.4,
+    "order_count": 5,
+    "units_bought": 8
+  },
+  {
+    "customer_id": "CUST0105",
+    "total_spend_inr": 9623.8,
+    "order_count": 4,
+    "units_bought": 12
+  },
+  {
+    "customer_id": "CUST0246",
+    "total_spend_inr": 9616.2,
+    "order_count": 4,
+    "units_bought": 10
+  },
+  {
+    "customer_id": "CUST0067",
+    "total_spend_inr": 9532.45,
+    "order_count": 4,
+    "units_bought": 8
+  },
+  {
+    "customer_id": "CUST0005",
+    "total_spend_inr": 9111.55,
+    "order_count": 2,
+    "units_bought": 9
+  },
+  {
+    "customer_id": "CUST0102",
+    "total_spend_inr": 8979.5,
+    "order_count": 2,
+    "units_bought": 11
+  },
+  {
+    "customer_id": "CUST0175",
+    "total_spend_inr": 8043.85,
+    "order_count": 4,
+    "units_bought": 9
+  },
+  {
+    "customer_id": "CUST0171",
+    "total_spend_inr": 7798.25,
+    "order_count": 2,
+    "units_bought": 7
+  },
+  {
+    "customer_id": "CUST0006",
+    "total_spend_inr": 7472.2,
+    "order_count": 3,
+    "units_bought": 8
+  }
+]

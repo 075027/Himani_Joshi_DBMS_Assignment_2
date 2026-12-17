@@ -1,0 +1,86 @@
+[
+  {
+    "product_id": "P010",
+    "product_name": "Webcam",
+    "units_sold": 864,
+    "revenue_inr": 1862534.85,
+    "orders": 457
+  },
+  {
+    "product_id": "P009",
+    "product_name": "Keyboard",
+    "units_sold": 895,
+    "revenue_inr": 1517726.35,
+    "orders": 441
+  },
+  {
+    "product_id": "P011",
+    "product_name": "Backpack",
+    "units_sold": 867,
+    "revenue_inr": 1303984.5,
+    "orders": 440
+  },
+  {
+    "product_id": "P002",
+    "product_name": "Bluetooth Speaker",
+    "units_sold": 917,
+    "revenue_inr": 1291463.45,
+    "orders": 455
+  },
+  {
+    "product_id": "P004",
+    "product_name": "USB-C Hub",
+    "units_sold": 887,
+    "revenue_inr": 1087392.9,
+    "orders": 437
+  },
+  {
+    "product_id": "P012",
+    "product_name": "Power Bank",
+    "units_sold": 877,
+    "revenue_inr": 981501.4,
+    "orders": 433
+  },
+  {
+    "product_id": "P006",
+    "product_name": "Desk Lamp",
+    "units_sold": 931,
+    "revenue_inr": 871227.9,
+    "orders": 465
+  },
+  {
+    "product_id": "P003",
+    "product_name": "Laptop Stand",
+    "units_sold": 905,
+    "revenue_inr": 765273.75,
+    "orders": 447
+  },
+  {
+    "product_id": "P001",
+    "product_name": "Wireless Mouse",
+    "units_sold": 910,
+    "revenue_inr": 425871.55,
+    "orders": 467
+  },
+  {
+    "product_id": "P007",
+    "product_name": "Water Bottle",
+    "units_sold": 974,
+    "revenue_inr": 365184.75,
+    "orders": 489
+  },
+  {
+    "product_id": "P005",
+    "product_name": "Notebook Set",
+    "units_sold": 807,
+    "revenue_inr": 227628.7,
+    "orders": 429
+  },
+  {
+    "product_id": "P008",
+    "product_name": "Phone Case",
+    "units_sold": 856,
+    "revenue_inr": 200233.35,
+    "orders": 438
+  }
+]

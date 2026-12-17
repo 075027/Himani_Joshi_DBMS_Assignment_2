@@ -1,0 +1,1502 @@
+[
+  {
+    "customer_id": "CUST0001",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0002",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0003",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0004",
+    "country": "United Kingdom",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0005",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0006",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0007",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0008",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0009",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0010",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0011",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0012",
+    "country": "UAE",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0013",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0014",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0015",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0016",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0017",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0018",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0019",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0020",
+    "country": "UAE",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0021",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0022",
+    "country": "UAE",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0023",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0024",
+    "country": "United Kingdom",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0025",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0026",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0027",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0028",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0029",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0030",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0031",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0032",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0033",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0034",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0035",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0036",
+    "country": "United Kingdom",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0037",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0038",
+    "country": "United Kingdom",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0039",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0040",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0041",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0042",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0043",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0044",
+    "country": "United Kingdom",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0045",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0046",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0047",
+    "country": "United Kingdom",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0048",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0049",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0050",
+    "country": "United Kingdom",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0051",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0052",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0053",
+    "country": "United Kingdom",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0054",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0055",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0056",
+    "country": "United Kingdom",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0057",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0058",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0059",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0060",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0061",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0062",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0063",
+    "country": "UAE",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0064",
+    "country": "UAE",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0065",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0066",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0067",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0068",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0069",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0070",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0071",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0072",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0073",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0074",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0075",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0076",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0077",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0078",
+    "country": "Singapore",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0079",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0080",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0081",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0082",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0083",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0084",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0085",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0086",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0087",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0088",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0089",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0090",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0091",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0092",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0093",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0094",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0095",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0096",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0097",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0098",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0099",
+    "country": "United Kingdom",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0100",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0101",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0102",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0103",
+    "country": "United Kingdom",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0104",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0105",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0106",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0107",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0108",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0109",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0110",
+    "country": "Singapore",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0111",
+    "country": "United Kingdom",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0112",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0113",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0114",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0115",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0116",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0117",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0118",
+    "country": "Singapore",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0119",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0120",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0121",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0122",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0123",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0124",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0125",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0126",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0127",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0128",
+    "country": "United Kingdom",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0129",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0130",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0131",
+    "country": "United Kingdom",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0132",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0133",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0134",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0135",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0136",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0137",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0138",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0139",
+    "country": "UAE",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0140",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0141",
+    "country": "United Kingdom",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0142",
+    "country": "Singapore",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0143",
+    "country": "United Kingdom",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0144",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0145",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0146",
+    "country": "Singapore",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0147",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0148",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0149",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0150",
+    "country": "UAE",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0151",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0152",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0153",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0154",
+    "country": "UAE",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0155",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0156",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0157",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0158",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0159",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0160",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0161",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0162",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0163",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0164",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0165",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0166",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0167",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0168",
+    "country": "United Kingdom",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0169",
+    "country": "United Kingdom",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0170",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0171",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0172",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0173",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0174",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0175",
+    "country": "United Kingdom",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0176",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0177",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0178",
+    "country": "UAE",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0179",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0180",
+    "country": "UAE",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0181",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0182",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0183",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0184",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0185",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0186",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0187",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0188",
+    "country": "Singapore",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0189",
+    "country": "Singapore",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0190",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0191",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0192",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0193",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0194",
+    "country": "United Kingdom",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0195",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0196",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0197",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0198",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0199",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0200",
+    "country": "UAE",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0201",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0202",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0203",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0204",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0205",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0206",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0207",
+    "country": "United Kingdom",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0208",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0209",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0210",
+    "country": "United Kingdom",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0211",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0212",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0213",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0214",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0215",
+    "country": "United Kingdom",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0216",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0217",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0218",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0219",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0220",
+    "country": "United Kingdom",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0221",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0222",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0223",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0224",
+    "country": "UAE",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0225",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0226",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0227",
+    "country": "UAE",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0228",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0229",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0230",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0231",
+    "country": "Singapore",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0232",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0233",
+    "country": "UAE",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0234",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0235",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0236",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0237",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0238",
+    "country": "United Kingdom",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0239",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0240",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0241",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0242",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0243",
+    "country": "UAE",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0244",
+    "country": "Singapore",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0245",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0246",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0247",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0248",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0249",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0250",
+    "country": "UAE",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0251",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0252",
+    "country": "Singapore",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0253",
+    "country": "UAE",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0254",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0255",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0256",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0257",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0258",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0259",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0260",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0261",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0262",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0263",
+    "country": "United Kingdom",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0264",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0265",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0266",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0267",
+    "country": "UAE",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0268",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0269",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0270",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0271",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0272",
+    "country": "UAE",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0273",
+    "country": "United Kingdom",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0274",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0275",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0276",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0277",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0278",
+    "country": "Singapore",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0279",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0280",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0281",
+    "country": "Singapore",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0282",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0283",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0284",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0285",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0286",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0287",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0288",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0289",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0290",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0291",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0292",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0293",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0294",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0295",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0296",
+    "country": "India",
+    "customer_segment": "Loyal"
+  },
+  {
+    "customer_id": "CUST0297",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0298",
+    "country": "India",
+    "customer_segment": "Returning"
+  },
+  {
+    "customer_id": "CUST0299",
+    "country": "India",
+    "customer_segment": "New"
+  },
+  {
+    "customer_id": "CUST0300",
+    "country": "India",
+    "customer_segment": "New"
+  }
+]
